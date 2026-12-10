@@ -1,0 +1,5 @@
+#!/bin/bash
+
+#Test output folders
+subproject1/test_area/
+subproject1/search_area/
