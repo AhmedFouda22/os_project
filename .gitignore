@@ -7,3 +7,6 @@ subproject1/perm_area/
 subproject1/backup_test/
 subproject1/backups/
 subproject1/restored/
+subproject2/programs/main_c
+subproject2/programs/main_cpp
+subproject2/programs/*.class/n
