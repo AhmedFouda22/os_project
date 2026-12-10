@@ -1,0 +1,31 @@
+System Report
+= User =
+ahmed-fouda
+= Date and time =
+Thu Dec 10 09:50:37 PM EET 2026
+= Hostname =
+AhmedFouda
+= Current directory =
+/home/ahmed-fouda/os_project/subproject1
+= Disk usage =
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           680M  2.4M  678M   1% /run
+/dev/sda2        25G   12G   12G  50% /
+tmpfs           1.7G     0  1.7G   0% /dev/shm
+tmpfs           1.7G  7.5M  1.7G   1% /tmp
+tmpfs           340M  100K  340M   1% /run/user/1000
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+= Memory usage =
+               total        used        free      shared  buff/cache   available
+Mem:           3.3Gi       1.7Gi       238Mi        42Mi       1.4Gi       1.6Gi
+Swap:          3.8Gi       249Mi       3.6Gi
+= Top 5 processes by memory =
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+ahmed-f+    8692  2.7 17.0 12120776 592040 ?     Sl   20:03   2:58 /snap/firefox/8763/usr/lib/firefox/firefox
+ahmed-f+    9605  1.3 13.9 3160484 484872 ?      Sl   20:03   1:29 /snap/firefox/8763/usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:45399 -prefMapHandle 1:293279 -jsInitHandle 2:161776 -parentBuildID 20260814105733 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {c1a15059-03d7-4d17-ac1d-4d492820303c} -parentPid 8692 -crashHelperPid 8768 -crashHelper 6 -crashReporter 7 -greomni /snap/firefox/8763/usr/lib/firefox/omni.ja -appomni /snap/firefox/8763/usr/lib/firefox/browser/omni.ja -appDir /snap/firefox/8763/usr/lib/firefox/browser 9 tab
+ahmed-f+    6420  1.5  6.6 2885924 231048 ?      Sl   18:20   3:12 /usr/bin/ptyxis --gapplication-service
+ahmed-f+    8900  0.3  5.7 2755712 199456 ?      Sl   20:03   0:22 /snap/firefox/8763/usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:32346 -prefMapHandle 1:293279 -jsInitHandle 2:161776 -parentBuildID 20260814105733 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {3974405d-9e72-4230-b8b3-52705e39b6f8} -parentPid 8692 -crashHelperPid 8768 -crashHelper 6 -crashReporter 7 -greomni /snap/firefox/8763/usr/lib/firefox/omni.ja -appomni /snap/firefox/8763/usr/lib/firefox/browser/omni.ja -appDir /snap/firefox/8763/usr/lib/firefox/browser 3 tab
+ahmed-f+    2637  5.2  5.6 5078044 195352 ?      Ssl  14:26  23:23 /usr/bin/gnome-shell --mode=ubuntu
+= Uptime =
+ 21:50:37 up  7:24,  1 user,  load average: 0.10, 0.10, 0.09
