@@ -4,3 +4,6 @@
 subproject1/test_area/
 subproject1/search_area/
 subproject1/perm_area/
+subproject1/backup_test/
+subproject1/backups/
+subproject1/restored/
